@@ -1,0 +1,16 @@
+{
+  "name": "playlist-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Visual Node-Based Playlist Maker Custom App for Spicetify",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "deploy": "node build.mjs --deploy"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.8.2"
+  }
+}
